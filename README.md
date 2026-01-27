@@ -1,4 +1,4 @@
-# Olá, me chamo Fábio Brizotti e Aqui se encontra minha Jornada ت
+# Hi, I'm Fabio and This is my journey. ت
 ░░░░░░░░▀████▀▄▄░░░░░░░░░░░░░░▄█<br>
 ░░░░░░░░░░█▀░░░░▀▀▄▄▄▄▄░░░░▄▄▀▀█<br>
 ░░▄░░░░░░░░█░░░░░░░░░░▀▀▀▀▄░░▄▀<br>
